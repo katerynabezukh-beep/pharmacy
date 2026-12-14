@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Аптека «Здорова»</title>
+<style>
+:root{--g:#1b7a43;--gd:#125a30;--gl:#e8f5ec;--tx:#1a2a20;--mu:#4a5a50;--bd:#cfe0d4;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--g:#4fc17f;--gd:#7fdba4;--gl:#16291e;--tx:#eef6f0;--mu:#b5c6ba;--bd:#2c4535;--bg:#0f1a13}}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg)}
+a{color:var(--g)}
+h1,h2,h3{line-height:1.25;margin:0 0 .5em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+button,input{font:inherit}
+.btn{display:inline-block;background:var(--g);color:#fff;border:2px solid var(--g);border-radius:10px;padding:12px 20px;font-weight:600;cursor:pointer;text-decoration:none}
+@media(prefers-color-scheme:dark){.btn{color:#0f1a13}}
+.btn.o{background:transparent;color:var(--g)}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;background:var(--bg);border-bottom:2px solid var(--bd);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;max-width:1080px;margin:0 auto;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.3rem;color:var(--g);text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:8px 12px;border-radius:8px;color:var(--tx);text-decoration:none;font-weight:600}
+nav a:hover,nav a.on{background:var(--gl);color:var(--gd)}
+.hot{font-weight:700;text-decoration:none}
+</style>
+<header>
+ <div class="bar">
+  <a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="currentColor"/><path d="M17 8h6v9h9v6h-9v9h-6v-9H8v-6h9z" fill="#fff"/></svg>Здорова</a>
+  <nav id="nav" aria-label="Головне меню">
+   <a href="#home" data-v="home">Головна</a>
+   <a href="#catalog" data-v="catalog">Каталог</a>
+   <a href="#sales" data-v="sales">Акції</a>
+   <a href="#info" data-v="info">Корисна інформація</a>
+   <a href="#about" data-v="about">Про аптеку</a>
+   <a href="#contacts" data-v="contacts">Контакти</a>
+  </nav>
+  <a class="hot" href="tel:0991488679">☎ 099 148 86 79</a>
+ </div>
+</header>
+
+<main id="main" class="wrap" style="padding-top:22px;padding-bottom:40px"></main>
+
+<style>
+footer{background:var(--gl);border-top:2px solid var(--bd);padding:24px 0;color:var(--mu);font-size:.95rem}
+footer b{color:var(--tx)}
+</style>
+<footer>
+ <div class="wrap">
+  <b>Аптека «Здорова»</b> · Гаряча лінія: <a href="tel:0991488679">099 148 86 79</a> · Щодня 08:00–21:00<br>
+  Навчальний проєкт. Ціни та товари демонстраційні. Перед застосуванням ліків прочитайте інструкцію або проконсультуйтесь з лікарем.
+ </div>
+</footer>
+
+<style>
+.hero{background:var(--gl);border-radius:18px;padding:32px 22px;text-align:center;margin-bottom:26px}
+.hero h1{font-size:clamp(1.7rem,5vw,2.6rem);color:var(--gd)}
+.hero p{color:var(--mu);margin:0 auto 18px;max-width:560px}
+.search{display:flex;gap:10px;max-width:640px;margin:0 auto;flex-wrap:wrap}
+.search input{flex:1;min-width:200px;padding:14px 16px;border:2px solid var(--g);border-radius:10px;background:var(--bg);color:var(--tx)}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:12px 0 30px}
+.cat{border:2px solid var(--bd);border-radius:14px;padding:20px;text-align:center;text-decoration:none;color:var(--tx);font-weight:700;background:var(--bg)}
+.cat:hover{border-color:var(--g);background:var(--gl)}
+.cat span{display:block;font-size:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{border:2px solid var(--bd);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.ph{height:120px;border-radius:10px;background:var(--gl);display:grid;place-items:center;font-size:3rem}
+.card h3{font-size:1.05rem;margin:0}
+.price{font-size:1.3rem;font-weight:800;color:var(--gd)}
+.old{text-decoration:line-through;color:var(--mu);font-size:.95rem;font-weight:400;margin-left:6px}
+.tag{display:inline-block;background:var(--gl);color:var(--gd);border-radius:20px;padding:2px 10px;font-size:.85rem;font-weight:600;align-self:flex-start}
+.ok{color:var(--g);font-weight:600;font-size:.9rem}
+.card .btn{margin-top:auto;text-align:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px}
+.chip{border:2px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:30px;padding:8px 16px;cursor:pointer;font-weight:600}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+@media(prefers-color-scheme:dark){.chip.on{color:#0f1a13}}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:26px;align-items:start}
+@media(max-width:700px){.prod{grid-template-columns:1fr}}
+.prod .ph{height:260px;font-size:6rem}
+.crumbs{color:var(--mu);margin-bottom:14px}
+.box{border:2px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:14px;background:var(--bg)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.empty{padding:30px;text-align:center;color:var(--mu)}
+</style>
+<script>
+var P=[
+{id:1,n:"Парацетамол 500 мг, 10 таблеток",c:"Ліки",p:52,e:"💊",d:"Жарознижувальний та знеболювальний засіб. Застосовується при підвищеній температурі та болю.",u:"Дорослим і дітям старше визначеного в інструкції віку. Дозування — за інструкцією або рекомендацією лікаря."},
+{id:2,n:"Ібупрофен 200 мг, 20 таблеток",c:"Ліки",p:67,e:"💊",d:"Протизапальний і знеболювальний засіб.",u:"Приймати після їжі, запиваючи водою. Дозування — за інструкцією."},
+{id:3,n:"Активоване вугілля, 10 таблеток",c:"Ліки",p:42,e:"⚫",d:"Сорбент, який застосовують при розладах травлення.",u:"Приймати окремо від інших ліків. Дозування — за інструкцією."},
+{id:4,n:"Краплі для носа, 15 мл",c:"Ліки",p:69,e:"💧",d:"Допомагають полегшити носове дихання при застуді.",u:"Не використовувати довше за термін, вказаний в інструкції."},
+{id:5,n:"Вітамін C 500 мг, 30 таблеток",c:"Вітаміни",p:67,e:"🍊",d:"Додаткове джерело вітаміну C для підтримки організму.",u:"Харчова добавка. Не є лікарським засобом."},
+{id:6,n:"Вітамін D3, 60 капсул",c:"Вітаміни",p:69,e:"☀️",d:"Додаткове джерело вітаміну D, особливо актуальне в холодну пору року.",u:"Харчова добавка. Перед прийомом проконсультуйтесь з лікарем."},
+{id:7,n:"Магній B6, 50 таблеток",c:"Вітаміни",p:52,e:"🌿",d:"Комплекс магнію та вітаміну B6.",u:"Харчова добавка. Приймати за інструкцією виробника."},
+{id:8,n:"Мультивітаміни для дорослих, 30 таблеток",c:"Вітаміни",p:129,e:"🍋",d:"Комплекс вітамінів і мінералів на кожен день.",u:"Харчова добавка. Не перевищуйте рекомендовану дозу."},
+{id:9,n:"Крем для рук зволожувальний, 75 мл",c:"Косметика",p:42,e:"🧴",d:"Живить і пом’якшує шкіру рук, швидко вбирається.",u:"Наносити на чисту суху шкіру за потреби."},
+{id:10,n:"Сонцезахисний крем SPF 50, 100 мл",c:"Косметика",p:69,e:"🧴",d:"Захищає шкіру від ультрафіолету.",u:"Наносити за 15–20 хвилин до виходу на сонце, оновлювати кожні 2 години."},
+{id:11,n:"Гігієнічна помада",c:"Косметика",p:52,e:"💄",d:"Захищає губи від сухості та вітру.",u:"Наносити за потреби протягом дня."},
+{id:12,n:"Дитячий сироп від кашлю, 100 мл",c:"Для дітей",p:67,e:"🍯",d:"Засіб на рослинній основі для дітей.",u:"Дозування залежить від віку — дивіться інструкцію або запитайте лікаря."},
+{id:13,n:"Дитячі підгузки, 30 шт.",c:"Для дітей",p:69,e:"👶",d:"М’які підгузки з захистом від протікання.",u:"Підбирайте розмір за вагою дитини."},
+{id:14,n:"Дитячий крем під підгузок, 50 г",c:"Для дітей",p:42,e:"🧸",d:"Захищає ніжну шкіру малюка.",u:"Наносити тонким шаром при зміні підгузка."},
+{id:15,n:"Електронний термометр",c:"Для дітей",p:52,e:"🌡️",d:"Швидке та точне вимірювання температури.",u:"Дотримуйтесь інструкції щодо вимірювання."},
+{id:16,n:"Пластир бактерицидний, 20 шт.",c:"Ліки",p:42,e:"🩹",d:"Захищає невеликі подряпини й рани від бруду.",u:"Наносити на чисту суху шкіру."}
+];
+var SALE={1:62,5:89,9:55,12:79,16:50};
+var CATS=[["Ліки","💊"],["Вітаміни","🍊"],["Косметика","🧴"],["Для дітей","🧸"]];
+var M=document.getElementById("main"),q="",cat="Усі";
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function card(x){var o=SALE[x.id];return '<div class="card"><div class="ph" aria-hidden="true">'+x.e+'</div><span class="tag">'+x.c+'</span><h3>'+esc(x.n)+'</h3><div class="price">'+x.p+' ₴'+(o?'<span class="old">'+o+' ₴</span>':'')+'</div><div class="ok">✓ В наявності</div><a class="btn o" href="#product-'+x.id+'">Дізнатися більше</a></div>'}
+function home(){
+ var pop=[1,5,9,12].map(function(i){return card(P[i-1])}).join('');
+ return '<section class="hero"><h1>Знайдіть потрібні ліки швидко</h1><p>Аптека «Здорова» — ліки, вітаміни, косметика та товари для дітей. Прості ціни та турбота про ваше здоров’я.</p><form class="search" id="hs" role="search"><input id="hq" type="search" aria-label="Пошук ліків" placeholder="Введіть назву препарату"><button class="btn" type="submit">Знайти</button></form></section>'+
+ '<h2>Категорії товарів</h2><div class="cats">'+CATS.map(function(c){return '<a class="cat" href="#catalog" data-cat="'+c[0]+'"><span>'+c[1]+'</span>'+c[0]+'</a>'}).join('')+'</div>'+
+ '<h2>Популярні товари</h2><div class="grid">'+pop+'</div>';
+}
+function catalog(){
+ var list=P.filter(function(x){return(cat=="Усі"||x.c==cat)&&x.n.toLowerCase().indexOf(q.toLowerCase())>-1});
+ return '<h1>Каталог</h1><form class="search" id="cs" role="search" style="margin:0 0 6px;max-width:none"><input id="cq" type="search" aria-label="Пошук за назвою" placeholder="Пошук за назвою" value="'+esc(q)+'"></form><div class="chips">'+["Усі"].concat(CATS.map(function(c){return c[0]})).map(function(c){return '<button class="chip'+(c==cat?' on':'')+'" data-c="'+c+'">'+c+'</button>'}).join('')+'</div>'+
+ (list.length?'<div class="grid">'+list.map(card).join('')+'</div>':'<p class="empty">Нічого не знайдено. Спробуйте іншу назву.</p>');
+}
+function product(id){
+ var x=P[id-1];if(!x)return '<p class="empty">Товар не знайдено. <a href="#catalog">До каталогу</a></p>';var o=SALE[x.id];
+ return '<p class="crumbs"><a href="#home">Головна</a> › <a href="#catalog">Каталог</a> › '+x.c+' › '+esc(x.n)+'</p><div class="prod"><div class="ph" aria-hidden="true">'+x.e+'</div><div><span class="tag">'+x.c+'</span><h1>'+esc(x.n)+'</h1><div class="price" style="font-size:2rem">'+x.p+' ₴'+(o?'<span class="old">'+o+' ₴</span>':'')+'</div><p class="ok">✓ В наявності</p><h3>Опис</h3><p>'+esc(x.d)+'</p><h3>Спосіб застосування</h3><p>'+esc(x.u)+'</p><p class="box" style="background:var(--gl)">Замовлення та наявність уточнюйте за гарячою лінією: <b><a href="tel:0991488679">099 148 86 79</a></b></p><a class="btn o" href="#catalog">← Назад до каталогу</a></div></div>';
+}
+function sales(){return '<h1>Акції</h1><p>Знижки та спеціальні пропозиції цього тижня.</p><div class="grid">'+Object.keys(SALE).map(function(i){return card(P[i-1])}).join('')+'</div>'}
+function info(){
+ var a=[["Як правильно приймати ліки","Завжди читайте інструкцію. Не збільшуйте дозу самостійно та не перевищуйте термін прийому."],["Профілактика застуди","Провітрюйте приміщення, часто мийте руки, достатньо спіть і пийте воду."],["Домашня аптечка","Тримайте жарознижувальне, антисептик, пластирі, термометр та перевіряйте терміни придатності."],["Зберігання препаратів","Зберігайте ліки в сухому місці, подалі від сонця та від дітей."],["Вітаміни: користь і обережність","Вітамінні добавки не замінюють повноцінне харчування. Про прийом краще порадитись з лікарем."],["Коли звертатися до лікаря","Якщо симптоми тривають кілька днів, посилюються або з’являється висока температура — не займайтесь самолікуванням."]];
+ return '<h1>Корисна інформація</h1><p>Статті про здоров’я та профілактику.</p><div class="two">'+a.map(function(t){return '<article class="box"><h3>'+t[0]+'</h3><p style="margin:0">'+t[1]+'</p></article>'}).join('')+'</div>';
+}
+function about(){return '<h1>Про аптеку</h1><div class="two"><div class="box"><h3>Хто ми</h3><p>Аптека «Здорова» допомагає людям будь-якого віку швидко знайти потрібні ліки та отримати зрозумілу інформацію.</p></div><div class="box"><h3>Наші переваги</h3><ul><li>Широкий асортимент</li><li>Доступні ціни</li><li>Консультація фармацевта</li><li>Зручний сайт для телефону</li><li>Корисні поради щодо здоров’я</li></ul></div></div>'}
+function contacts(){return '<h1>Контакти</h1><div class="two"><div class="box"><h3>Адреса</h3><p>м. Київ, вул. Здоров’я, 1<br><small>(демонстраційна адреса)</small></p><h3>Графік роботи</h3><p>Пн–Нд: 08:00 – 21:00</p></div><div class="box"><h3>Гаряча лінія</h3><p style="font-size:1.6rem;font-weight:800;margin:0"><a href="tel:0991488679">099 148 86 79</a></p><p>Телефонуйте, щоб дізнатися про наявність і ціни.</p></div></div>'}
+function route(){
+ var h=(location.hash||"#home").slice(1),v=h.split("-")[0],html;
+ if(h.indexOf("product-")==0){html=product(+h.slice(8));v="catalog"}
+ else if(h=="catalog")html=catalog();
+ else if(h=="sales")html=sales();else if(h=="info")html=info();
+ else if(h=="about")html=about();else if(h=="contacts")html=contacts();
+ else{html=home();h="home"}
+ M.innerHTML=html;
+ document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.dataset.v==v)});
+ scrollTo(0,0);
+}
+M.addEventListener("click",function(e){
+ var c=e.target.closest("[data-cat]");if(c){cat=c.dataset.cat;q=""}
+ var b=e.target.closest(".chip");if(b){cat=b.dataset.c;M.innerHTML=catalog()}
+});
+M.addEventListener("input",function(e){if(e.target.id=="cq"){q=e.target.value;var p=e.target.selectionStart;M.innerHTML=catalog();var i=document.getElementById("cq");i.focus();i.setSelectionRange(p,p)}});
+M.addEventListener("submit",function(e){e.preventDefault();if(e.target.id=="hs"){q=document.getElementById("hq").value;cat="Усі";location.hash="catalog";if(location.hash=="#catalog")route()}});
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
